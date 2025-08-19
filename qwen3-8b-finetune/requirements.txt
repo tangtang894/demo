@@ -1,0 +1,40 @@
+# 核心依赖
+torch>=2.0.0
+transformers>=4.35.0
+datasets>=2.14.0
+peft>=0.6.0
+accelerate>=0.24.0
+bitsandbytes>=0.41.0
+deepspeed>=0.12.0
+
+# 训练相关
+tensorboard>=2.14.0
+wandb>=0.15.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# 评估相关
+rouge>=1.0.1
+nltk>=3.8.0
+jieba>=0.42.1
+
+# 工具库
+tqdm>=4.65.0
+loguru>=0.7.0
+fire>=0.5.0
+typer>=0.9.0
+
+# 可选：如果需要使用Flash Attention
+# flash-attn>=2.3.0
+
+# 可选：如果需要使用xFormers
+# xformers>=0.0.22
+
+# 可选：如果需要量化支持
+# auto-gptq>=0.4.0
+# optimum>=1.13.0
